@@ -1,5 +1,7 @@
 Blade components ready to use, built with Laravel, Tailwind, Livewire, and AlpineJS in mind. Please use with caution because are still work in progress.
 
+- [Form components](https://github.com/masterix21/x-blade-components/wiki/01.-Form-components)
+
 ## Support me
 
 Hi there. If you are here, I'm already grateful to you: it means that I'm working in the right way.
