@@ -18,6 +18,9 @@ Inherit all properties from [`Field`](https://github.com/masterix21/x-blade-comp
 ### Usage
 ```blade
 <x-bc-form:input-field label="Input field" error-bag="inputField" :value="'My value'" />
+```
 
+or, if you use Laravel Livewire:
+```blade
 <x-bc-form:input-field label="Input field" error-bag="inputField" wire:model.lazy="inputField" />
 ```
