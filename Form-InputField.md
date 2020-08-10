@@ -24,3 +24,16 @@ or, if you use Laravel Livewire:
 ```blade
 <x-bc-form:input-field label="Input field" error-bag="inputField" wire:model.lazy="inputField" />
 ```
+
+### Scopes
+
+- `prepend`
+- `append`
+
+Example:
+```blade
+<x-bc-form:input-field label="Input field" error-bag="inputField" :value="'My value'">
+    <x-slot name="prepend">Prepend</x-slot>
+    <x-slot name="append">Append</x-slot>
+</x-bc-form:input-field>
+```
