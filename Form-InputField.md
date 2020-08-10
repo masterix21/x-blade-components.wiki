@@ -32,7 +32,7 @@ or, if you use Laravel Livewire:
 
 Example:
 ```blade
-<x-bc-form:input-field label="Input field" error-bag="inputField" :value="'My value'">
+<x-bc-form:input-field>
     <x-slot name="prepend">Prepend</x-slot>
     <x-slot name="append">Append</x-slot>
 </x-bc-form:input-field>
