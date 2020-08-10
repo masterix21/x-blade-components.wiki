@@ -2,7 +2,7 @@ It's the class input field, `<input type="text" />`.
 
 ### Properties
 
-Inherit all properties from [`Field`](https://github.com/masterix21/x-blade-components/wiki/01.01.-Field#properties)
+Inherit all properties from [`Field`](https://github.com/masterix21/x-blade-components/wiki/Form-Field#properties)
 
 | name | type | default value | description |
 |-|-|-|-|
