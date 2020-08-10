@@ -14,7 +14,7 @@ Inherit all properties from [`Field`](https://github.com/masterix21/x-blade-comp
 | readOnly | bool | false | Determs if the field is read-only (or not) |
 | value | mixed | null | Field value |
 | placeholder | ?string | null | Field placeholder |
-| schale | int | 2 | Decimal places |
+| scale | int | 2 | Decimal places |
 
 ### Usage
 ```blade
