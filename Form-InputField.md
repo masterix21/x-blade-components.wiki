@@ -14,3 +14,10 @@ Inherit all properties from [`Field`](https://github.com/masterix21/x-blade-comp
 | readOnly | bool | false | Determs if the field is read-only (or not) |
 | value | mixed | null | Field value |
 | placeholder | ?string | null | Field placeholder |
+
+### Usage
+```blade
+<x-bc-form:input-field label="Input field" error-bag="inputField" :value="'My value'" />
+
+<x-bc-form:input-field label="Input field" error-bag="inputField" wire:model.lazy="inputField" />
+```
