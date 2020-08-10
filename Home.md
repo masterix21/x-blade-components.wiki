@@ -12,7 +12,7 @@ If you like my effort on the open-source projects (mine or others), please take 
 
 ## Credits
 
-I'm grateful to [Spatie's team](https://spatie.be) for their excellent work (this docs website is an example of what they are doing for the community). If I'm here, it's because Freek stimulates me to be a better developer. Thank you all.
+I'm grateful to [Spatie's team](https://spatie.be) for their excellent work. If I'm here, it's because Freek stimulates me to be a better developer. Thank you all.
 
 ## Questions and issues
 
