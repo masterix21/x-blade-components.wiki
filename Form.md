@@ -1,7 +1,7 @@
 There are a lot of form components, all ready to use.
 
-- [`Field`](https://github.com/masterix21/x-blade-components/wiki/01.01.-Field)
-- `InputField`
+- [`Field`](https://github.com/masterix21/x-blade-components/wiki/Form-Field)
+- [`InputField`](https://github.com/masterix21/x-blade-components/wiki/Form-InputField)
 - `PasswordField`
 - `NumberField`
 - `MoneyField`
