@@ -2,3 +2,4 @@
 2. [Form components](https://github.com/masterix21/x-blade-components/wiki/Form)
     - [Field](https://github.com/masterix21/x-blade-components/wiki/Form-Field)
     - [InputField](https://github.com/masterix21/x-blade-components/wiki/Form-InputField)
+    - [PasswordField](https://github.com/masterix21/x-blade-components/wiki/Form-PasswordField)
