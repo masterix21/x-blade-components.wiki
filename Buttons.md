@@ -1,0 +1,1 @@
+- [`Confirm`](https://github.com/masterix21/x-blade-components/wiki/Buttons-Confirm)
