@@ -1,4 +1,4 @@
-Render an input field that allow date values using [Flatpickr](https://flatpickr.js.org/).
+Render an input field that allow date value(s), and display a calendar using [Flatpickr](https://flatpickr.js.org/).
 
 ### Properties
 
