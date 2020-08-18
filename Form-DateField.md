@@ -23,7 +23,7 @@ Render an input field that allow date value(s), and display a calendar using [Fl
 
 or, if you use Laravel Livewire:
 ```blade
-<x-bc-form:money-field label="Date field" error-bag="dateField" value-format="Y-m-D" display-format="d/m/Y" wire:model.lazy="moneyField" />
+<x-bc-form:date-field label="Date field" error-bag="dateField" value-format="Y-m-D" display-format="d/m/Y" wire:model.lazy="moneyField" />
 ```
 
 ### Scopes
@@ -33,8 +33,8 @@ or, if you use Laravel Livewire:
 
 Example:
 ```blade
-<x-bc-form:money-field>
+<x-bc-form:date-field>
     <x-slot name="prepend">Prepend</x-slot>
     <x-slot name="append">Append</x-slot>
-</x-bc-form:money-field>
+</x-bc-form:date-field>
 ```
