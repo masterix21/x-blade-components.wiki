@@ -6,4 +6,4 @@
 - [`DateField`](https://github.com/masterix21/x-blade-components/wiki/Form-DateField)
 - [`ToggleField`](https://github.com/masterix21/x-blade-components/wiki/Form-ToggleField)
 - [`TextareaField`](https://github.com/masterix21/x-blade-components/wiki/Form-TextareaField)
-- `SelectField` (undocumented)
+- [`SelectField`](https://github.com/masterix21/x-blade-components/wiki/Form-SelectField)
