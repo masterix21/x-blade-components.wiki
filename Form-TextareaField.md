@@ -22,7 +22,7 @@ Inherit all properties from [`Field`](https://github.com/masterix21/x-blade-comp
 
 or, if you use Laravel Livewire:
 ```blade
-<x-bc-form:textarea-field label="Textarea field" error-bag="textareaField" wire:model.lazy="inputField" />
+<x-bc-form:textarea-field label="Textarea field" error-bag="textareaField" wire:model.lazy="textareaField" />
 ```
 
 ### Scopes
