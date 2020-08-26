@@ -2,7 +2,7 @@ Render an input field that allow only numeric characters, with scale feature.
 
 ### Properties
 
-Inherit all properties from [`Field`](https://github.com/masterix21/x-blade-components/wiki/Form-Field#properties), but adds new ones.
+Inherits all properties from [`Field`](https://github.com/masterix21/x-blade-components/wiki/Form-Field#properties), but adds new ones.
 
 | name | type | default value | description |
 |-|-|-|-|
