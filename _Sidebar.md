@@ -8,6 +8,6 @@
     - [DateField](https://github.com/masterix21/x-blade-components/wiki/Form-DateField)
     - [ToggleField](https://github.com/masterix21/x-blade-components/wiki/Form-ToggleField)
     - [TextareaField](https://github.com/masterix21/x-blade-components/wiki/Form-TextareaField)
-    - SelectField
+    - [SelectField](https://github.com/masterix21/x-blade-components/wiki/Form-SelectField)
 3. [Buttons](https://github.com/masterix21/x-blade-components/wiki/Buttons)
     - [Confirm](https://github.com/masterix21/x-blade-components/wiki/Buttons-Confirm)
