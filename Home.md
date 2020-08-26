@@ -13,7 +13,11 @@ If you like my effort on the open-source projects (mine or others), please take 
 
 ## Credits
 
-I'm grateful to [Spatie's team](https://spatie.be) for their excellent work. If I'm here, it's because Freek stimulates me to be a better developer. Thank you all.
+I'm grateful to [Spatie's team](https://spatie.be) for their excellent work. If I'm here, it's because Freek stimulates me to be a better developer. Last but not least, a special thanks to these products (and people who collaborate on it):
+- [Tailwind.css](https://tailwindcss.com) and [Tailwind UI](https://tailwindui.com)
+- [AlpineJS](https://github.com/alpinejs/alpine)
+- [Laravel Livewire](https://laravel-livewire.com)
+- [Laravel](https://laravel.com)
 
 ## Questions and issues
 
