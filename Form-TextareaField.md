@@ -2,7 +2,7 @@ It's the class textarea field, `<textarea>Your content</textarea>`.
 
 ### Properties
 
-Inherit all properties from [`Field`](https://github.com/masterix21/x-blade-components/wiki/Form-Field#properties)
+Inherits all properties from [`Field`](https://github.com/masterix21/x-blade-components/wiki/Form-Field#properties)
 
 | name | type | default value | description |
 |-|-|-|-|
