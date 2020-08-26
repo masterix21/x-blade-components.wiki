@@ -2,7 +2,7 @@ Render an input field that allow money values, with currency supports.
 
 ### Properties
 
-Inherit all properties from [`NumberField`](https://github.com/masterix21/x-blade-components/wiki/Form-NumberField#properties), but adds new ones.
+Inherits all properties from [`NumberField`](https://github.com/masterix21/x-blade-components/wiki/Form-NumberField#properties), but adds new ones.
 
 | name | type | default value | description |
 |-|-|-|-|
