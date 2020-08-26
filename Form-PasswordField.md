@@ -1,5 +1,7 @@
 Render a password input field, with show/hide password feature.
 
+![Example](https://github.com/masterix21/x-blade-components/blob/master/examples/form/password-field.gif?raw=true)
+
 ### Properties
 
 Inherit all properties from [`Field`](https://github.com/masterix21/x-blade-components/wiki/Form-Field#properties)
