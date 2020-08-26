@@ -6,5 +6,8 @@
     - [NumberField](https://github.com/masterix21/x-blade-components/wiki/Form-NumberField)
     - [MoneyField](https://github.com/masterix21/x-blade-components/wiki/Form-MoneyField)
     - [DateField](https://github.com/masterix21/x-blade-components/wiki/Form-DateField)
+    - ToggleField
+    - [TextareaField](https://github.com/masterix21/x-blade-components/wiki/Form-TextareaField)
+    - SelectField
 3. [Buttons](https://github.com/masterix21/x-blade-components/wiki/Buttons)
     - [Confirm](https://github.com/masterix21/x-blade-components/wiki/Buttons-Confirm)
