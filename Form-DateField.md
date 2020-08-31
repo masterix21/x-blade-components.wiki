@@ -12,6 +12,8 @@ Render an input field that allow date value(s), and display a calendar using [Fl
 | readOnly | bool | false | Determs if the field is read-only (or not) |
 | value | mixed | null | Field value |
 | placeholder | ?string | null | Field placeholder |
+| hint | ?string | null | Hint text shown above the form component |
+| help | ?string | null | Hint text shown after the form component |
 | valueFormat | ?string | null | Input form value |
 | displayFormat | ?string | null | Alternative value shown to the UI |
 | mode | ?string | null | Determs if the calendar will works as single value (default), range or multiple values. |
