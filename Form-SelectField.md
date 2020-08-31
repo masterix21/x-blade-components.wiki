@@ -11,6 +11,8 @@ Like a `<select></select>`, but beautiful and flexible.
 | readOnly | bool | false | Determs if the field is read-only (or not) |
 | value | mixed | null | Field value |
 | placeholder | ?string | null | Field placeholder |
+| hint | ?string | null | Hint text shown above the form component |
+| help | ?string | null | Hint text shown after the form component |
 | options | array | [] | Selectable options |
 | multiple | bool | false | Determs if the select allows multiple selections |
 
