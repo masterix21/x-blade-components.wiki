@@ -12,3 +12,5 @@ This is the start point of any form components: has an empty container with labe
 | readOnly | bool | false | Determs if the field is read-only (or not) |
 | value | mixed | null | Field value |
 | placeholder | ?string | null | Field placeholder |
+| hint | ?string | null | Hint text shown above the form component |
+| help | ?string | null | Hint text shown after the form component |
