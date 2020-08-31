@@ -11,6 +11,8 @@ Render a toggle field that allows binary values (true/false). It's like a checkb
 | disabled | bool | false | Determs if the field is disable (or not) |
 | readOnly | bool | false | Determs if the field is read-only (or not) |
 | value | mixed | null | Field value |
+| hint | ?string | null | Hint text shown above the form component |
+| help | ?string | null | Hint text shown after the form component |
 | trueValue | mixed | true | Value that match the true condition |
 | falseValue | mixed | false | Value that match the false condition |
 
