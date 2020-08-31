@@ -18,6 +18,8 @@ Inherits all properties from [`Field`](https://github.com/masterix21/x-blade-com
 | readOnly | bool | false | Determs if the field is read-only (or not) |
 | value | mixed | null | Field value |
 | placeholder | ?string | null | Field placeholder |
+| hint | ?string | null | Hint text shown above the form component |
+| help | ?string | null | Hint text shown after the form component |
 
 ### Usage
 ```blade
