@@ -17,15 +17,21 @@ Render an input field that allow date value(s), and display a calendar using [Fl
 | valueFormat | ?string | null | Input form value |
 | displayFormat | ?string | null | Alternative value shown to the UI |
 | mode | ?string | null | Determs if the calendar will works as single value (default), range or multiple values. |
+| customConfig | ?array | null | Allow to extend the flatpickr with custom configurations |
 
 ### Usage
 ```blade
 <x-bc-form:date-field label="Date field" error-bag="dateField" value-format="Y-m-D" display-format="d/m/Y" />
 ```
 
-or, if you use Laravel Livewire:
+If you use Laravel Livewire:
 ```blade
 <x-bc-form:date-field label="Date field" error-bag="dateField" value-format="Y-m-D" display-format="d/m/Y" wire:model.lazy="moneyField" />
+```
+
+Finally, to show the time:
+```blade
+<x-bc-form:date-field label="Date Time field" error-bag="dateField" value-format="Y-m-D H:i" display-format="m/D/Y H:i" wire:model.lazy="moneyField" :custom-config="['enableTime' => true]" />
 ```
 
 ### Scopes
