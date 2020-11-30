@@ -18,12 +18,12 @@ Like a `<select></select>`, but beautiful and flexible.
 
 ### Usage
 ```blade
-<x-bc-form:select-field label="Select field" error-bag="selectField" :value="'M'" :options="['M' => 'Male', 'F' => 'Female']" />
+<x-bc-form:select-field label="Select field" error-bag="selectField" value="M" :options="['M' => 'Male', 'F' => 'Female']" />
 ```
 
 or, if you use Laravel Livewire:
 ```blade
-<x-bc-form:select-field label="Select field" error-bag="selectField" :value="'M'" wire:model="selectField" :options="['M' => 'Male', 'F' => 'Female']" />
+<x-bc-form:select-field label="Select field" error-bag="selectField" value="M" wire:model="selectField" :options="['M' => 'Male', 'F' => 'Female']" />
 ```
 
 ### Scopes
